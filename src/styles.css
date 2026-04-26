@@ -1,0 +1,51 @@
+/* 
+.head{
+    font-family:Nerko One;
+    font-size: 4em;
+    color: green;
+}
+
+ul{
+    /
+}
+
+.list-group-item{
+    font-family: Happy Monkey;
+    font-weight: 800;
+    font-size: 1.1em;
+    height: 2.5em;
+    transition: 0.6s cubic-bezier(0.165, 0.84, 0.44, 1)
+}
+
+li:hover{
+    scale: 1.01;
+}
+
+
+
+/* .check {
+    appearance: none;          /* removes browser default checkbox */
+  /* -webkit-appearance: none;  /* for Safari/Chrome */
+  /* -moz-appearance: none;
+    border: 1.75px solid grey;
+    border-radius: 3.5px;
+    width: 15px;
+    height: 15px;
+    position: relative;
+}
+
+.check:checked{
+  background-color: rgb(250, 220, 160); 
+  border-color: rgb(250, 220, 160) ;  
+}
+
+.check:checked:after {
+  content: '✔'; /* can replace with any symbol or even SVG */
+  /* color: grey;
+  position: absolute;
+  top:-8px;
+  left: 2.5px;
+  font-size: 16px;
+ 
+} */ */
+

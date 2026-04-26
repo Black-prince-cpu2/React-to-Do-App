@@ -1,0 +1,26 @@
+html, body, #root{
+  height: 100%;
+}
+
+#root{
+  background-color: black;
+  border: 6px solid orange;
+  
+}
+
+body{
+    /* border: 6px solid brown; */
+}
+
+
+.list-group {
+  margin:25px;
+
+}
+
+.list-group-item{
+  width:100%;
+  text-align: center;
+  background-color: black;
+  color: white;
+}
